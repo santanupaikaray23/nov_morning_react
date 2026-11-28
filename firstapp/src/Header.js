@@ -3,13 +3,13 @@ import React, {Component} from 'react';
 class Header extends Component{
     render(){
         return(
-            <div>
+            <center>
                 <center>
                     <h1>React App</h1>
 
                 </center>
                 <hr/>
-            </div>
+            </center>
         )
     }
 
